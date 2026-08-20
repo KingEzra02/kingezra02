@@ -13,7 +13,7 @@
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ezramagaganeofficial@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=KingEzra02&color=6C63FF&style=for-the-badge&label=PROFILE+VIEWS)
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Sep%202026-4CAF50?style=for-the-badge)
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Available%202026-4CAF50?style=for-the-badge)
 📍 Pretoria, Gauteng, South Africa
 
 </div>
