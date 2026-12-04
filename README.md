@@ -24,8 +24,6 @@
 
 I'm a **Junior Software Engineer** specialising in **Java & Spring Boot backend development**. I've built and deployed full-stack **FinTech and enterprise systems** on AWS, and I'm currently exploring **AI integration in backend services**.
 
-My target domain is **FinTech and e-commerce** — I want to build engineering that directly impacts people's financial lives. I care about **correctness, data integrity, and performance**, and prioritise **strong fundamentals, clean architecture, and clear system design**.
-
 ```typescript
 const ezra = {
   role: "Junior Software Engineer",
