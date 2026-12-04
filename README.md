@@ -143,16 +143,13 @@ production patterns: layered architecture, REST APIs, and secure auth.
 
 ## 💼 Experience
 
-**Software Engineering Intern** — *Data Science Academy* · Aug 2025 – Aug 2026
-Building production backend services with Java & Spring Boot using layered architecture. Designing RESTful APIs, implementing JWT authentication and RBAC, architecting PostgreSQL schemas, and containerising deployments with Docker.
-
 **Software Developer Trainee** — *mLab Southern Africa (CodeTribe)* · Jun 2025 – Aug 2025
 Developed React.js web features integrated with backend APIs. Collaborated in Agile sprints and implemented structured frontend-to-backend data exchange.
 
 **Backend Developer Intern (WIL)** — *ICEP* · Jul 2024 – Jun 2025
 12-month Work Integrated Learning placement. Built and deployed RESTful APIs using ASP.NET Web API and SQL Server, optimised database queries, and improved performance for live systems.
 
-**Academic Tutor — Computer Science** — *Tshwane University of Technology* · Mar 2025 – PRESENT
+**Academic Tutor — Computer Science** — *Tshwane University of Technology* · Mar 2025 – Nov 2026
 Mentored 40+ first-year students in Java programming, OOP design, and algorithmic problem solving.
 
 ---
